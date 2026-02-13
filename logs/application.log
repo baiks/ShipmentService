@@ -1355,3 +1355,800 @@ org.springframework.web.servlet.resource.NoResourceFoundException: No static res
 2026-02-13 13:16:29 [restartedMain] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 13 endpoints beneath base path '/actuator'
 2026-02-13 13:16:29 [restartedMain] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8032 (http) with context path '/'
 2026-02-13 13:16:29 [restartedMain] INFO  c.r.shipment.ShipmentApplication - Started ShipmentApplication in 11.786 seconds (process running for 13.376)
+2026-02-13 14:20:11 [http-nio-8032-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-13 14:20:11 [http-nio-8032-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-02-13 14:20:11 [http-nio-8032-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Detected StandardServletMultipartResolver
+2026-02-13 14:20:11 [http-nio-8032-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Detected AcceptHeaderLocaleResolver
+2026-02-13 14:20:11 [http-nio-8032-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@5d54c389
+2026-02-13 14:20:11 [http-nio-8032-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Detected org.springframework.web.servlet.support.SessionFlashMapManager@5406fa7
+2026-02-13 14:20:11 [http-nio-8032-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2026-02-13 14:20:11 [http-nio-8032-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2026-02-13 14:20:11 [http-nio-8032-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - GET "/swagger-ui/index.html", parameters={}
+2026-02-13 14:20:11 [http-nio-8032-exec-1] DEBUG o.s.w.s.h.SimpleUrlHandlerMapping - Mapped to ResourceHttpRequestHandler [classpath [META-INF/resources/webjars/]]
+2026-02-13 14:20:11 [http-nio-8032-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Completed 304 NOT_MODIFIED
+2026-02-13 14:20:11 [http-nio-8032-exec-2] DEBUG o.s.web.servlet.DispatcherServlet - GET "/swagger-ui/swagger-initializer.js", parameters={}
+2026-02-13 14:20:11 [http-nio-8032-exec-2] DEBUG o.s.w.s.h.SimpleUrlHandlerMapping - Mapped to ResourceHttpRequestHandler [classpath [META-INF/resources/webjars/]]
+2026-02-13 14:20:11 [http-nio-8032-exec-2] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-02-13 14:20:13 [http-nio-8032-exec-3] DEBUG o.s.web.servlet.DispatcherServlet - GET "/v3/api-docs/swagger-config", parameters={}
+2026-02-13 14:20:13 [http-nio-8032-exec-3] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to org.springdoc.webmvc.ui.SwaggerConfigResource#openapiJson(HttpServletRequest)
+2026-02-13 14:20:13 [http-nio-8032-exec-3] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [*/*] and supported [application/json]
+2026-02-13 14:20:13 [http-nio-8032-exec-3] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [{configUrl=/v3/api-docs/swagger-config, oauth2RedirectUrl=http://localhost:8032/swagger-ui/oauth2-re (truncated)...]
+2026-02-13 14:20:13 [http-nio-8032-exec-3] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-02-13 14:20:13 [http-nio-8032-exec-4] DEBUG o.s.web.servlet.DispatcherServlet - GET "/v3/api-docs", parameters={}
+2026-02-13 14:20:13 [http-nio-8032-exec-4] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to org.springdoc.webmvc.api.OpenApiWebMvcResource#openapiJson(HttpServletRequest, String, Locale)
+2026-02-13 14:20:15 [http-nio-8032-exec-4] INFO  o.s.api.AbstractOpenApiResource - Init duration for springdoc-openapi is: 1158 ms
+2026-02-13 14:20:15 [http-nio-8032-exec-4] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, */*] and supported [application/json]
+2026-02-13 14:20:15 [http-nio-8032-exec-4] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [{7b226f70656e617069223a22332e302e31222c22696e666f223a7b227469746c65223a224679616f72612061737369676e6 (truncated)...]
+2026-02-13 14:20:15 [http-nio-8032-exec-4] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-02-13 14:20:25 [http-nio-8032-exec-5] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/shipments/health", parameters={}
+2026-02-13 14:20:25 [http-nio-8032-exec-5] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.routing.shipment.controllers.ShipmentController#health()
+2026-02-13 14:20:25 [http-nio-8032-exec-5] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-02-13 14:20:25 [http-nio-8032-exec-5] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing [{service=Shipment Routing Service, status=UP}]
+2026-02-13 14:20:25 [http-nio-8032-exec-5] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-02-13 14:21:15 [http-nio-8032-exec-7] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/shipments/carriers", parameters={}
+2026-02-13 14:21:15 [http-nio-8032-exec-7] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.routing.shipment.controllers.ShipmentController#getSupportedCarriers()
+2026-02-13 14:21:15 [http-nio-8032-exec-7] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-02-13 14:21:15 [http-nio-8032-exec-7] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing [{count=3, supportedCarriers=[DHL, UPS, POSTNL]}]
+2026-02-13 14:21:15 [http-nio-8032-exec-7] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-02-13 14:22:48 [http-nio-8032-exec-9] DEBUG o.s.web.servlet.DispatcherServlet - POST "/api/shipments", parameters={}
+2026-02-13 14:22:48 [http-nio-8032-exec-9] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.routing.shipment.controllers.ShipmentController#createShipment(ShipmentRequest)
+2026-02-13 14:22:48 [http-nio-8032-exec-9] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Read "application/json;charset=UTF-8" to [ShipmentRequest(shipmentId=ID, carrier=UPS, destination=Amsterdam, weight=100.0, origin=Edihoven, cu (truncated)...]
+2026-02-13 14:22:48 [http-nio-8032-exec-9] INFO  c.r.s.controllers.ShipmentController - Received shipment request for carrier: UPS
+2026-02-13 14:22:48 [http-nio-8032-exec-9] INFO  c.r.s.services.CarrierRoutingService - Routing shipment ID to carrier UPS
+2026-02-13 14:22:48 [http-nio-8032-exec-9] INFO  c.r.s.p.AbstractCarrierProcessor - Processing shipment ID for carrier UPS
+2026-02-13 14:22:48 [http-nio-8032-exec-9] INFO  c.r.s.c.RestCarrierConnector - Sending shipment ID via REST API to carrier: UPS
+2026-02-13 14:22:49 [http-nio-8032-exec-9] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        c 
+    FROM
+        Carrier c 
+    WHERE
+        c.carrierCode = :carrierCode 
+        AND c.isActive = TRUE */ select
+            c1_0.id,
+            c1_0.carrier_code,
+            c1_0.carrier_name,
+            c1_0.connection_type,
+            c1_0.created_at,
+            c1_0.description,
+            c1_0.is_active,
+            c1_0.priority,
+            c1_0.updated_at 
+        from
+            carriers c1_0 
+        where
+            c1_0.carrier_code=? 
+            and c1_0.is_active=true
+2026-02-13 14:22:49 [http-nio-8032-exec-9] ERROR c.r.s.c.RestCarrierConnector - Failed to send shipment ID via REST API to carrier UPS
+java.lang.IllegalArgumentException: Carrier not found or inactive: UPS
+	at com.routing.shipment.connectors.RestCarrierConnector.lambda$send$0(RestCarrierConnector.java:44)
+	at java.base/java.util.Optional.orElseThrow(Optional.java:403)
+	at com.routing.shipment.connectors.RestCarrierConnector.send(RestCarrierConnector.java:43)
+	at com.routing.shipment.processors.AbstractCarrierProcessor.process(AbstractCarrierProcessor.java:41)
+	at com.routing.shipment.services.CarrierRoutingService.routeAndProcess(CarrierRoutingService.java:54)
+	at com.routing.shipment.controllers.ShipmentController.createShipment(ShipmentController.java:39)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:190)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1003)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:653)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:723)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.servlet.resource.ResourceUrlEncodingFilter.doFilter(ResourceUrlEncodingFilter.java:66)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:110)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1778)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+2026-02-13 14:22:49 [http-nio-8032-exec-9] ERROR c.r.s.p.AbstractCarrierProcessor - Failed to process shipment ID for carrier UPS
+java.lang.RuntimeException: REST API transmission failed: Carrier not found or inactive: UPS
+	at com.routing.shipment.connectors.RestCarrierConnector.send(RestCarrierConnector.java:63)
+	at com.routing.shipment.processors.AbstractCarrierProcessor.process(AbstractCarrierProcessor.java:41)
+	at com.routing.shipment.services.CarrierRoutingService.routeAndProcess(CarrierRoutingService.java:54)
+	at com.routing.shipment.controllers.ShipmentController.createShipment(ShipmentController.java:39)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:190)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1003)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:653)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:723)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.servlet.resource.ResourceUrlEncodingFilter.doFilter(ResourceUrlEncodingFilter.java:66)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:110)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1778)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+Caused by: java.lang.IllegalArgumentException: Carrier not found or inactive: UPS
+	at com.routing.shipment.connectors.RestCarrierConnector.lambda$send$0(RestCarrierConnector.java:44)
+	at java.base/java.util.Optional.orElseThrow(Optional.java:403)
+	at com.routing.shipment.connectors.RestCarrierConnector.send(RestCarrierConnector.java:43)
+	... 51 common frames omitted
+2026-02-13 14:22:49 [http-nio-8032-exec-9] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-02-13 14:22:49 [http-nio-8032-exec-9] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing [ShipmentResponse(shipmentId=ID, carrier=UPS, status=FAILED, message=Failed to process shipment: REST (truncated)...]
+2026-02-13 14:22:49 [http-nio-8032-exec-9] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-02-13 14:53:10 [http-nio-8032-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - POST "/api/shipments", parameters={}
+2026-02-13 14:53:10 [http-nio-8032-exec-1] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.routing.shipment.controllers.ShipmentController#createShipment(ShipmentRequest)
+2026-02-13 14:53:10 [http-nio-8032-exec-1] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Read "application/json;charset=UTF-8" to [ShipmentRequest(shipmentId=ID, carrier=UPS, destination=Amsterdam, weight=100.0, origin=Edihoven, cu (truncated)...]
+2026-02-13 14:53:10 [http-nio-8032-exec-1] INFO  c.r.s.controllers.ShipmentController - Received shipment request for carrier: UPS
+2026-02-13 14:53:10 [http-nio-8032-exec-1] INFO  c.r.s.services.CarrierRoutingService - Routing shipment ID to carrier UPS
+2026-02-13 14:53:10 [http-nio-8032-exec-1] INFO  c.r.s.p.AbstractCarrierProcessor - Processing shipment ID for carrier UPS
+2026-02-13 14:53:10 [http-nio-8032-exec-1] INFO  c.r.s.c.RestCarrierConnector - Sending shipment ID via REST API to carrier: UPS
+2026-02-13 14:53:10 [http-nio-8032-exec-1] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        c 
+    FROM
+        Carrier c 
+    WHERE
+        c.carrierCode = :carrierCode 
+        AND c.isActive = TRUE */ select
+            c1_0.id,
+            c1_0.carrier_code,
+            c1_0.carrier_name,
+            c1_0.connection_type,
+            c1_0.created_at,
+            c1_0.description,
+            c1_0.is_active,
+            c1_0.priority,
+            c1_0.updated_at 
+        from
+            carriers c1_0 
+        where
+            c1_0.carrier_code=? 
+            and c1_0.is_active=true
+2026-02-13 14:53:10 [http-nio-8032-exec-1] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        c 
+    FROM
+        CarrierRestConfig c 
+    WHERE
+        c.carrierId = :carrierId 
+        AND c.isActive = TRUE */ select
+            crc1_0.id,
+            crc1_0.api_key,
+            crc1_0.auth_password,
+            crc1_0.auth_type,
+            crc1_0.auth_username,
+            crc1_0.base_url,
+            crc1_0.bearer_token,
+            crc1_0.carrier_id,
+            crc1_0.config_name,
+            crc1_0.created_at,
+            crc1_0.custom_headers,
+            crc1_0.is_active,
+            crc1_0.oauth_client_id,
+            crc1_0.oauth_client_secret,
+            crc1_0.oauth_token_url,
+            crc1_0.retry_attempts,
+            crc1_0.shipment_endpoint,
+            crc1_0.timeout_seconds,
+            crc1_0.tracking_endpoint,
+            crc1_0.updated_at 
+        from
+            carrier_rest_configs crc1_0 
+        where
+            crc1_0.carrier_id=? 
+            and crc1_0.is_active=true
+2026-02-13 14:53:10 [http-nio-8032-exec-1] DEBUG o.s.web.client.RestTemplate - HTTP POST https://onlinetools.ups.com/security/v1/oauth/token
+2026-02-13 14:53:10 [http-nio-8032-exec-1] DEBUG o.s.web.client.RestTemplate - Accept=[application/json, application/yaml, application/*+json]
+2026-02-13 14:53:10 [http-nio-8032-exec-1] DEBUG o.s.web.client.RestTemplate - Writing [grant_type=client_credentials&client_id=your_ups_client_id&client_secret=your_ups_client_secret] as "application/x-www-form-urlencoded"
+2026-02-13 14:53:14 [http-nio-8032-exec-1] DEBUG o.s.web.client.RestTemplate - Response 400 BAD_REQUEST
+2026-02-13 14:53:14 [http-nio-8032-exec-1] ERROR c.r.s.c.RestCarrierConnector - OAuth2 token retrieval failed: 400 Bad Request on POST request for "https://onlinetools.ups.com/security/v1/oauth/token": "{"response":{"errors":[{"code":"10400","message":"Invalid/Missing Authorization Header"}]}}"
+org.springframework.web.client.HttpClientErrorException$BadRequest: 400 Bad Request on POST request for "https://onlinetools.ups.com/security/v1/oauth/token": "{"response":{"errors":[{"code":"10400","message":"Invalid/Missing Authorization Header"}]}}"
+	at org.springframework.web.client.HttpClientErrorException.create(HttpClientErrorException.java:106)
+	at org.springframework.web.client.DefaultResponseErrorHandler.handleError(DefaultResponseErrorHandler.java:145)
+	at org.springframework.web.client.DefaultResponseErrorHandler.handleError(DefaultResponseErrorHandler.java:120)
+	at org.springframework.web.client.RestTemplate.handleResponse(RestTemplate.java:807)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:756)
+	at org.springframework.web.client.RestTemplate.execute(RestTemplate.java:677)
+	at org.springframework.web.client.RestTemplate.postForEntity(RestTemplate.java:430)
+	at com.routing.shipment.connectors.RestCarrierConnector.getOAuth2Token(RestCarrierConnector.java:192)
+	at com.routing.shipment.connectors.RestCarrierConnector.buildHeaders(RestCarrierConnector.java:155)
+	at com.routing.shipment.connectors.RestCarrierConnector.sendToCarrierApi(RestCarrierConnector.java:82)
+	at com.routing.shipment.connectors.RestCarrierConnector.send(RestCarrierConnector.java:53)
+	at com.routing.shipment.processors.AbstractCarrierProcessor.process(AbstractCarrierProcessor.java:41)
+	at com.routing.shipment.services.CarrierRoutingService.routeAndProcess(CarrierRoutingService.java:54)
+	at com.routing.shipment.controllers.ShipmentController.createShipment(ShipmentController.java:39)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:190)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1003)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:653)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:723)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.servlet.resource.ResourceUrlEncodingFilter.doFilter(ResourceUrlEncodingFilter.java:66)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:110)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1778)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+2026-02-13 14:53:14 [http-nio-8032-exec-1] ERROR c.r.s.c.RestCarrierConnector - Error sending to carrier API: OAuth2 authentication failed
+java.lang.RuntimeException: OAuth2 authentication failed
+	at com.routing.shipment.connectors.RestCarrierConnector.getOAuth2Token(RestCarrierConnector.java:203)
+	at com.routing.shipment.connectors.RestCarrierConnector.buildHeaders(RestCarrierConnector.java:155)
+	at com.routing.shipment.connectors.RestCarrierConnector.sendToCarrierApi(RestCarrierConnector.java:82)
+	at com.routing.shipment.connectors.RestCarrierConnector.send(RestCarrierConnector.java:53)
+	at com.routing.shipment.processors.AbstractCarrierProcessor.process(AbstractCarrierProcessor.java:41)
+	at com.routing.shipment.services.CarrierRoutingService.routeAndProcess(CarrierRoutingService.java:54)
+	at com.routing.shipment.controllers.ShipmentController.createShipment(ShipmentController.java:39)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:190)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1003)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:653)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:723)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.servlet.resource.ResourceUrlEncodingFilter.doFilter(ResourceUrlEncodingFilter.java:66)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:110)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1778)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+Caused by: org.springframework.web.client.HttpClientErrorException$BadRequest: 400 Bad Request on POST request for "https://onlinetools.ups.com/security/v1/oauth/token": "{"response":{"errors":[{"code":"10400","message":"Invalid/Missing Authorization Header"}]}}"
+	at org.springframework.web.client.HttpClientErrorException.create(HttpClientErrorException.java:106)
+	at org.springframework.web.client.DefaultResponseErrorHandler.handleError(DefaultResponseErrorHandler.java:145)
+	at org.springframework.web.client.DefaultResponseErrorHandler.handleError(DefaultResponseErrorHandler.java:120)
+	at org.springframework.web.client.RestTemplate.handleResponse(RestTemplate.java:807)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:756)
+	at org.springframework.web.client.RestTemplate.execute(RestTemplate.java:677)
+	at org.springframework.web.client.RestTemplate.postForEntity(RestTemplate.java:430)
+	at com.routing.shipment.connectors.RestCarrierConnector.getOAuth2Token(RestCarrierConnector.java:192)
+	... 54 common frames omitted
+2026-02-13 14:53:14 [http-nio-8032-exec-1] ERROR c.r.s.c.RestCarrierConnector - Failed to send shipment ID via REST API to carrier UPS
+java.lang.RuntimeException: API call failed: OAuth2 authentication failed
+	at com.routing.shipment.connectors.RestCarrierConnector.sendToCarrierApi(RestCarrierConnector.java:101)
+	at com.routing.shipment.connectors.RestCarrierConnector.send(RestCarrierConnector.java:53)
+	at com.routing.shipment.processors.AbstractCarrierProcessor.process(AbstractCarrierProcessor.java:41)
+	at com.routing.shipment.services.CarrierRoutingService.routeAndProcess(CarrierRoutingService.java:54)
+	at com.routing.shipment.controllers.ShipmentController.createShipment(ShipmentController.java:39)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:190)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1003)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:653)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:723)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.servlet.resource.ResourceUrlEncodingFilter.doFilter(ResourceUrlEncodingFilter.java:66)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:110)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1778)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+Caused by: java.lang.RuntimeException: OAuth2 authentication failed
+	at com.routing.shipment.connectors.RestCarrierConnector.getOAuth2Token(RestCarrierConnector.java:203)
+	at com.routing.shipment.connectors.RestCarrierConnector.buildHeaders(RestCarrierConnector.java:155)
+	at com.routing.shipment.connectors.RestCarrierConnector.sendToCarrierApi(RestCarrierConnector.java:82)
+	... 52 common frames omitted
+Caused by: org.springframework.web.client.HttpClientErrorException$BadRequest: 400 Bad Request on POST request for "https://onlinetools.ups.com/security/v1/oauth/token": "{"response":{"errors":[{"code":"10400","message":"Invalid/Missing Authorization Header"}]}}"
+	at org.springframework.web.client.HttpClientErrorException.create(HttpClientErrorException.java:106)
+	at org.springframework.web.client.DefaultResponseErrorHandler.handleError(DefaultResponseErrorHandler.java:145)
+	at org.springframework.web.client.DefaultResponseErrorHandler.handleError(DefaultResponseErrorHandler.java:120)
+	at org.springframework.web.client.RestTemplate.handleResponse(RestTemplate.java:807)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:756)
+	at org.springframework.web.client.RestTemplate.execute(RestTemplate.java:677)
+	at org.springframework.web.client.RestTemplate.postForEntity(RestTemplate.java:430)
+	at com.routing.shipment.connectors.RestCarrierConnector.getOAuth2Token(RestCarrierConnector.java:192)
+	... 54 common frames omitted
+2026-02-13 14:53:14 [http-nio-8032-exec-1] ERROR c.r.s.p.AbstractCarrierProcessor - Failed to process shipment ID for carrier UPS
+java.lang.RuntimeException: REST API transmission failed: API call failed: OAuth2 authentication failed
+	at com.routing.shipment.connectors.RestCarrierConnector.send(RestCarrierConnector.java:63)
+	at com.routing.shipment.processors.AbstractCarrierProcessor.process(AbstractCarrierProcessor.java:41)
+	at com.routing.shipment.services.CarrierRoutingService.routeAndProcess(CarrierRoutingService.java:54)
+	at com.routing.shipment.controllers.ShipmentController.createShipment(ShipmentController.java:39)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:190)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1003)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:653)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:723)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.servlet.resource.ResourceUrlEncodingFilter.doFilter(ResourceUrlEncodingFilter.java:66)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:110)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1778)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+Caused by: java.lang.RuntimeException: API call failed: OAuth2 authentication failed
+	at com.routing.shipment.connectors.RestCarrierConnector.sendToCarrierApi(RestCarrierConnector.java:101)
+	at com.routing.shipment.connectors.RestCarrierConnector.send(RestCarrierConnector.java:53)
+	... 51 common frames omitted
+Caused by: java.lang.RuntimeException: OAuth2 authentication failed
+	at com.routing.shipment.connectors.RestCarrierConnector.getOAuth2Token(RestCarrierConnector.java:203)
+	at com.routing.shipment.connectors.RestCarrierConnector.buildHeaders(RestCarrierConnector.java:155)
+	at com.routing.shipment.connectors.RestCarrierConnector.sendToCarrierApi(RestCarrierConnector.java:82)
+	... 52 common frames omitted
+Caused by: org.springframework.web.client.HttpClientErrorException$BadRequest: 400 Bad Request on POST request for "https://onlinetools.ups.com/security/v1/oauth/token": "{"response":{"errors":[{"code":"10400","message":"Invalid/Missing Authorization Header"}]}}"
+	at org.springframework.web.client.HttpClientErrorException.create(HttpClientErrorException.java:106)
+	at org.springframework.web.client.DefaultResponseErrorHandler.handleError(DefaultResponseErrorHandler.java:145)
+	at org.springframework.web.client.DefaultResponseErrorHandler.handleError(DefaultResponseErrorHandler.java:120)
+	at org.springframework.web.client.RestTemplate.handleResponse(RestTemplate.java:807)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:756)
+	at org.springframework.web.client.RestTemplate.execute(RestTemplate.java:677)
+	at org.springframework.web.client.RestTemplate.postForEntity(RestTemplate.java:430)
+	at com.routing.shipment.connectors.RestCarrierConnector.getOAuth2Token(RestCarrierConnector.java:192)
+	... 54 common frames omitted
+2026-02-13 14:53:14 [http-nio-8032-exec-1] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-02-13 14:53:14 [http-nio-8032-exec-1] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing [ShipmentResponse(shipmentId=ID, carrier=UPS, status=FAILED, message=Failed to process shipment: REST (truncated)...]
+2026-02-13 14:53:14 [http-nio-8032-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-02-13 14:55:18 [http-nio-8032-exec-3] DEBUG o.s.web.servlet.DispatcherServlet - POST "/api/shipments", parameters={}
+2026-02-13 14:55:18 [http-nio-8032-exec-3] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.routing.shipment.controllers.ShipmentController#createShipment(ShipmentRequest)
+2026-02-13 14:55:18 [http-nio-8032-exec-3] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Read "application/json;charset=UTF-8" to [ShipmentRequest(shipmentId=ID, carrier=POSTNL, destination=Amsterdam, weight=100.0, origin=Edihoven, (truncated)...]
+2026-02-13 14:55:18 [http-nio-8032-exec-3] INFO  c.r.s.controllers.ShipmentController - Received shipment request for carrier: POSTNL
+2026-02-13 14:55:18 [http-nio-8032-exec-3] INFO  c.r.s.services.CarrierRoutingService - Routing shipment ID to carrier POSTNL
+2026-02-13 14:55:18 [http-nio-8032-exec-3] INFO  c.r.s.p.AbstractCarrierProcessor - Processing shipment ID for carrier POSTNL
+2026-02-13 14:55:18 [http-nio-8032-exec-3] INFO  c.r.s.c.SftpCarrierConnector - Sending shipment ID via SFTP to carrier: POSTNL
+2026-02-13 14:55:18 [http-nio-8032-exec-3] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        c 
+    FROM
+        Carrier c 
+    WHERE
+        c.carrierCode = :carrierCode 
+        AND c.isActive = TRUE */ select
+            c1_0.id,
+            c1_0.carrier_code,
+            c1_0.carrier_name,
+            c1_0.connection_type,
+            c1_0.created_at,
+            c1_0.description,
+            c1_0.is_active,
+            c1_0.priority,
+            c1_0.updated_at 
+        from
+            carriers c1_0 
+        where
+            c1_0.carrier_code=? 
+            and c1_0.is_active=true
+2026-02-13 14:55:18 [http-nio-8032-exec-3] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        c 
+    FROM
+        CarrierSftpConfig c 
+    WHERE
+        c.carrierId = :carrierId 
+        AND c.isActive = TRUE */ select
+            csc1_0.id,
+            csc1_0.carrier_id,
+            csc1_0.config_name,
+            csc1_0.connection_timeout,
+            csc1_0.connection_type,
+            csc1_0.created_at,
+            csc1_0.download_path,
+            csc1_0.file_name_pattern,
+            csc1_0.host,
+            csc1_0.is_active,
+            csc1_0.password,
+            csc1_0.port,
+            csc1_0.private_key_path,
+            csc1_0.remote_path,
+            csc1_0.session_timeout,
+            csc1_0.updated_at,
+            csc1_0.username 
+        from
+            carrier_sftp_configs csc1_0 
+        where
+            csc1_0.carrier_id=? 
+            and csc1_0.is_active=true
+2026-02-13 14:55:18 [http-nio-8032-exec-3] ERROR c.r.s.c.SftpCarrierConnector - SFTP connection error: java.io.FileNotFoundException: /etc/shipment-service/keys/postnl_private_key.pem (No such file or directory)
+com.jcraft.jsch.JSchException: java.io.FileNotFoundException: /etc/shipment-service/keys/postnl_private_key.pem (No such file or directory)
+	at com.jcraft.jsch.KeyPair.load(KeyPair.java:656)
+	at com.jcraft.jsch.IdentityFile.newInstance(IdentityFile.java:37)
+	at com.jcraft.jsch.JSch.addIdentity(JSch.java:493)
+	at com.jcraft.jsch.JSch.addIdentity(JSch.java:457)
+	at com.routing.shipment.connectors.SftpCarrierConnector.uploadToSftp(SftpCarrierConnector.java:90)
+	at com.routing.shipment.connectors.SftpCarrierConnector.send(SftpCarrierConnector.java:56)
+	at com.routing.shipment.processors.AbstractCarrierProcessor.process(AbstractCarrierProcessor.java:41)
+	at com.routing.shipment.services.CarrierRoutingService.routeAndProcess(CarrierRoutingService.java:54)
+	at com.routing.shipment.controllers.ShipmentController.createShipment(ShipmentController.java:39)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:190)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1003)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:653)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:723)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.servlet.resource.ResourceUrlEncodingFilter.doFilter(ResourceUrlEncodingFilter.java:66)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:110)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1778)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+Caused by: java.io.FileNotFoundException: /etc/shipment-service/keys/postnl_private_key.pem (No such file or directory)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at com.jcraft.jsch.Util.fromFile(Util.java:483)
+	at com.jcraft.jsch.KeyPair.load(KeyPair.java:654)
+	... 56 common frames omitted
+2026-02-13 14:55:18 [http-nio-8032-exec-3] ERROR c.r.s.c.SftpCarrierConnector - Failed to send shipment ID via SFTP to carrier POSTNL
+java.lang.RuntimeException: SFTP connection failed: java.io.FileNotFoundException: /etc/shipment-service/keys/postnl_private_key.pem (No such file or directory)
+	at com.routing.shipment.connectors.SftpCarrierConnector.uploadToSftp(SftpCarrierConnector.java:135)
+	at com.routing.shipment.connectors.SftpCarrierConnector.send(SftpCarrierConnector.java:56)
+	at com.routing.shipment.processors.AbstractCarrierProcessor.process(AbstractCarrierProcessor.java:41)
+	at com.routing.shipment.services.CarrierRoutingService.routeAndProcess(CarrierRoutingService.java:54)
+	at com.routing.shipment.controllers.ShipmentController.createShipment(ShipmentController.java:39)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:190)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1003)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:653)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:723)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.servlet.resource.ResourceUrlEncodingFilter.doFilter(ResourceUrlEncodingFilter.java:66)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:110)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1778)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+Caused by: com.jcraft.jsch.JSchException: java.io.FileNotFoundException: /etc/shipment-service/keys/postnl_private_key.pem (No such file or directory)
+	at com.jcraft.jsch.KeyPair.load(KeyPair.java:656)
+	at com.jcraft.jsch.IdentityFile.newInstance(IdentityFile.java:37)
+	at com.jcraft.jsch.JSch.addIdentity(JSch.java:493)
+	at com.jcraft.jsch.JSch.addIdentity(JSch.java:457)
+	at com.routing.shipment.connectors.SftpCarrierConnector.uploadToSftp(SftpCarrierConnector.java:90)
+	... 52 common frames omitted
+Caused by: java.io.FileNotFoundException: /etc/shipment-service/keys/postnl_private_key.pem (No such file or directory)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at com.jcraft.jsch.Util.fromFile(Util.java:483)
+	at com.jcraft.jsch.KeyPair.load(KeyPair.java:654)
+	... 56 common frames omitted
+2026-02-13 14:55:18 [http-nio-8032-exec-3] ERROR c.r.s.p.AbstractCarrierProcessor - Failed to process shipment ID for carrier POSTNL
+java.lang.RuntimeException: SFTP transmission failed: SFTP connection failed: java.io.FileNotFoundException: /etc/shipment-service/keys/postnl_private_key.pem (No such file or directory)
+	at com.routing.shipment.connectors.SftpCarrierConnector.send(SftpCarrierConnector.java:66)
+	at com.routing.shipment.processors.AbstractCarrierProcessor.process(AbstractCarrierProcessor.java:41)
+	at com.routing.shipment.services.CarrierRoutingService.routeAndProcess(CarrierRoutingService.java:54)
+	at com.routing.shipment.controllers.ShipmentController.createShipment(ShipmentController.java:39)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:190)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1003)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:653)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:723)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.servlet.resource.ResourceUrlEncodingFilter.doFilter(ResourceUrlEncodingFilter.java:66)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:110)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1778)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+Caused by: java.lang.RuntimeException: SFTP connection failed: java.io.FileNotFoundException: /etc/shipment-service/keys/postnl_private_key.pem (No such file or directory)
+	at com.routing.shipment.connectors.SftpCarrierConnector.uploadToSftp(SftpCarrierConnector.java:135)
+	at com.routing.shipment.connectors.SftpCarrierConnector.send(SftpCarrierConnector.java:56)
+	... 51 common frames omitted
+Caused by: com.jcraft.jsch.JSchException: java.io.FileNotFoundException: /etc/shipment-service/keys/postnl_private_key.pem (No such file or directory)
+	at com.jcraft.jsch.KeyPair.load(KeyPair.java:656)
+	at com.jcraft.jsch.IdentityFile.newInstance(IdentityFile.java:37)
+	at com.jcraft.jsch.JSch.addIdentity(JSch.java:493)
+	at com.jcraft.jsch.JSch.addIdentity(JSch.java:457)
+	at com.routing.shipment.connectors.SftpCarrierConnector.uploadToSftp(SftpCarrierConnector.java:90)
+	... 52 common frames omitted
+Caused by: java.io.FileNotFoundException: /etc/shipment-service/keys/postnl_private_key.pem (No such file or directory)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at com.jcraft.jsch.Util.fromFile(Util.java:483)
+	at com.jcraft.jsch.KeyPair.load(KeyPair.java:654)
+	... 56 common frames omitted
+2026-02-13 14:55:18 [http-nio-8032-exec-3] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-02-13 14:55:18 [http-nio-8032-exec-3] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing [ShipmentResponse(shipmentId=ID, carrier=POSTNL, status=FAILED, message=Failed to process shipment: S (truncated)...]
+2026-02-13 14:55:18 [http-nio-8032-exec-3] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
