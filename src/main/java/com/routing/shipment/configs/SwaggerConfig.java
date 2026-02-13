@@ -11,9 +11,9 @@ import org.springframework.context.annotation.Configuration;
 @Configuration
 @OpenAPIDefinition(
         info = @Info(
-                title = "Fyaora assignment API",
+                title = "Shipment Service",
                 version = "1.0",
-                description = "Fyaora assignment API",
+                description = "Shipment Service API",
                 contact = @Contact(
                         name = "The interviewee Team",
                         email = "paulkabaiku023@gmail.com"
